@@ -1,6 +1,6 @@
 ## Getting back job results via Promise API
 
-**Use Case**
+**Use Case:**
 This is mostly useful when you want to use the `queue` as a concurrency control.
 The idea here is to define a wrapper class that will have just a single instance to enqueue jobs and provides a simple API returning a promise that resolves or rejects depending on job fails or completes.
 
@@ -54,5 +54,5 @@ const result = await myQueue.addJob(() => {
 // result === 42
 ```
 
-**Caveats**
-To handle synchronous jobs the class may need a few tweaks.
+**Caveats:**
+- To handle synchronous jobs the class may need a few tweaks.
